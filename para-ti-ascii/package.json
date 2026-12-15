@@ -1,0 +1,13 @@
+{
+  "name": "para-ti-ascii",
+  "version": "1.0.0",
+  "description": "Arte ASCII 3D interactivo: un ramo de flores sostenido por un perrito.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "serve . -l 3000"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
